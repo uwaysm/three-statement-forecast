@@ -1,8 +1,6 @@
 # Three-Statement Forecast Model
 
-<!-- INLINE VIDEO URL -->
-
-[![Preview of the Three-Statement Forecast Model dashboard](docs/media/demo-preview.gif)](docs/media/demo.mp4)
+https://github.com/user-attachments/assets/98eb2487-5570-46c9-96b4-731df50e1387
 
 [▶ Watch the full demo with narration and captions (MP4, 1 min 25 sec)](docs/media/demo.mp4)
 
