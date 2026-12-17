@@ -1,0 +1,108 @@
+company: Harbourline Commercial Cleaning Pty Ltd
+description: Fictional sample data · Perth, WA · AUD
+# Opening balances for the first cash flow statement.
+opening:
+  cash: 100000
+  receivables: 160000
+  inventory: 10000
+  other_current_assets: 20000
+  ppe: 260000
+  payables: 80000
+  other_current_liabilities: 70000
+  debt: 200000
+  equity: 100000
+  retained_earnings: 100000
+history:
+  - year: 2023
+    revenue: 1560000
+    cogs: 1014000
+    gross_profit: 546000
+    operating_expenses: 350000
+    ebitda: 196000
+    depreciation: 50000
+    ebit: 146000
+    interest: 14000
+    tax: 39600
+    net_profit: 92400
+    cash: 103000
+    receivables: 180000
+    inventory: 12000
+    other_current_assets: 20000
+    ppe: 280000
+    payables: 90000
+    other_current_liabilities: 75000
+    debt: 170000
+    equity: 100000
+    retained_earnings: 160000
+  - year: 2024
+    revenue: 1750000
+    cogs: 1120000
+    gross_profit: 630000
+    operating_expenses: 405000
+    ebitda: 225000
+    depreciation: 55000
+    ebit: 170000
+    interest: 12000
+    tax: 47400
+    net_profit: 110600
+    cash: 115000
+    receivables: 200000
+    inventory: 15000
+    other_current_assets: 20000
+    ppe: 300000
+    payables: 100000
+    other_current_liabilities: 80000
+    debt: 140000
+    equity: 100000
+    retained_earnings: 230000
+  - year: 2025
+    revenue: 2000000
+    cogs: 1260000
+    gross_profit: 740000
+    operating_expenses: 470000
+    ebitda: 270000
+    depreciation: 60000
+    ebit: 210000
+    interest: 10000
+    tax: 60000
+    net_profit: 140000
+    cash: 144000
+    receivables: 220000
+    inventory: 16000
+    other_current_assets: 20000
+    ppe: 330000
+    payables: 110000
+    other_current_liabilities: 90000
+    debt: 110000
+    equity: 100000
+    retained_earnings: 320000
+
+# Rates are fractions. Interest applies to opening term debt and revolver.
+drivers:
+  revenue_growth: 0.07
+  gross_margin: 0.37
+  opex_ratio: 0.235
+  dso: 40
+  dio: 5
+  dpo: 32
+  capex_ratio: 0.045
+  depreciation_rate: 0.18
+  interest_rate: 0.08
+  tax_rate: 0.30
+  dividend_payout: 0.35
+  minimum_cash: 100000
+  annual_repayment: 30000
+scenarios:
+  downside:
+    revenue_growth: -0.03
+    gross_margin: 0.32
+    opex_ratio: 0.25
+    dso: 65
+    dpo: 25
+  base: {}
+  upside:
+    revenue_growth: 0.12
+    gross_margin: 0.40
+    opex_ratio: 0.22
+    dso: 34
+    dividend_payout: 0.40
