@@ -19,6 +19,8 @@ def _number(row: dict, key: str) -> float:
 
 
 def _balance(row: dict, label: str) -> Balance:
+    if not isinstance(row, dict):
+        raise ValueError(f"{label} must be a balance sheet mapping")
     amounts = {f.name: _number(row, f.name) for f in fields(Balance)
                if f.name != "revolver" or f.name in row}
     balance = Balance(**amounts)

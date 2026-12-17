@@ -66,3 +66,13 @@ def test_bad_sources(tmp_path: Path, text: str) -> None:
         load_history(path)
     with pytest.raises(ValueError):
         load_history("unsupported.pdf")
+
+
+@pytest.mark.parametrize("key,value", [("opening", 1), ("scenarios", {}), ("drivers", None)])
+def test_malformed_settings(tmp_path: Path, key: str, value: object) -> None:
+    data = yaml.safe_load(SAMPLE.read_text())
+    data[key] = value
+    path = tmp_path / "case.yaml"
+    path.write_text(yaml.safe_dump(data))
+    with pytest.raises(ValueError):
+        load_case(path)
