@@ -1,0 +1,62 @@
+[
+  {
+    "id": "intro",
+    "action": "title",
+    "narration": "Before buying a business, how would you check whether it can pay off its debt?",
+    "caption": "Can the business pay off its debt?"
+  },
+  {
+    "id": "base",
+    "action": "overview",
+    "narration": "Take this fictional Perth cleaning company. By year five, the base case shows no debt and around three hundred and seventy four thousand dollars in cash.",
+    "caption": "Base case in 2030 · A$374,367 in cash and no debt"
+  },
+  {
+    "id": "collections",
+    "action": "slow_payments",
+    "narration": "What if customers take sixty days to pay instead of forty? That leaves about a hundred and fifty six thousand dollars less in the bank.",
+    "caption": "Cash falls to A$217,905 when customers pay 20 days later"
+  },
+  {
+    "id": "income",
+    "action": "show_income",
+    "narration": "Look at the first forecast year. The income statement still shows a profit of just over a hundred and fifty four thousand dollars.",
+    "caption": "First year · A$154,490 in net profit"
+  },
+  {
+    "id": "cash",
+    "action": "trace_cash",
+    "narration": "But some of those sales are still unpaid. The cash flow statement shows the business borrowing nearly fifty thousand dollars. That loan appears on the balance sheet.",
+    "caption": "The business borrows A$48,532 to cover the gap"
+  },
+  {
+    "id": "checks",
+    "action": "show_checks",
+    "narration": "The model checks that the balance sheet balances and that both statements show the same cash balance, every year.",
+    "caption": "All three checks pass in every forecast year"
+  },
+  {
+    "id": "downside",
+    "action": "downside",
+    "narration": "Now try the downside case. Sales fall by three per cent a year, and the company still owes over a hundred and fifty thousand dollars after five years.",
+    "caption": "Downside in 2030 · A$151,406 still owed"
+  },
+  {
+    "id": "comparison",
+    "action": "compare_cash",
+    "narration": "In the upside case, cash grows to over six hundred thousand dollars. Compare all three lines to see how the gap widens over five years.",
+    "caption": "Compare cash across all three scenarios"
+  },
+  {
+    "id": "export",
+    "action": "download_excel",
+    "narration": "Back in the base case, I can download one Excel workbook for the deal team. It includes the assumptions, all three statements and the checks.",
+    "caption": "One Excel workbook for the deal team"
+  },
+  {
+    "id": "outro",
+    "action": "credits",
+    "narration": "For this buyer, the next question is simple. How quickly do customers actually pay?",
+    "caption": "Ask to see when customers paid their invoices"
+  }
+]
